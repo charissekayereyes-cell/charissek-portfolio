@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>E-Portfolio | Charisse Kaye G. Reyes</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f5f7fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navigation */
+nav {
+    background-color: #1f2933;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #60a5fa;
+}
+
+/* Header */
+header {
+    background: linear-gradient(to right, #2563eb, #1e40af);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.profile-pic {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 4px solid white;
+    background-color: #cbd5e1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 60px;
+    font-weight: bold;
+    margin: 0 auto 15px auto;
+    color: #1e40af;
+}
+
+header h1 {
+    font-size: 2.2em;
+}
+
+header p {
+    font-size: 1.1em;
+    margin-top: 5px;
+}
+
+/* Sections */
+section {
+    background: white;
+    width: 85%;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+section h2 {
+    color: #1e40af;
+    margin-bottom: 15px;
+    border-left: 5px solid #2563eb;
+    padding-left: 10px;
+}
+
+/* Lists */
+ul {
+    margin-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* Project Cards */
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background-color: #f1f5f9;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.card h3 {
+    color: #1e40af;
+    margin-bottom: 8px;
+}
+
+/* Footer */
+footer {
+    background-color: #1f2933;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<nav>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#beliefs">Beliefs</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+    </ul>
+</nav>
+
+<!-- Header -->
+<header>
+    <!-- Embedded Photo Placeholder -->
+    <div class="profile-pic">CR</div>
+    <h1>Charisse Kaye G. Reyes</h1>
+    <p>Student | Professional E-Portfolio</p>
+</header>
+
+<!-- About -->
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        This e-portfolio is a compilation of my academic and professional materials
+        that exemplifies my beliefs, skills, qualifications, education, training,
+        and experiences. It reflects my learning journey, achievements, and
+        continuous growth as a student.
+    </p>
+</section>
+
+<!-- Beliefs -->
+<section id="beliefs">
+    <h2>Beliefs and Values</h2>
+    <ul>
+        <li>Continuous learning and self-improvement</li>
+        <li>Integrity, discipline, and responsibility</li>
+        <li>Commitment to excellence and growth</li>
+    </ul>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+    <h2>Skills</h2>
+    <ul>
+        <li>Communication (oral and written)</li>
+        <li>Time management and organization</li>
+        <li>Problem-solving and critical thinking</li>
+        <li>Computer and basic technical skills</li>
+        <li>Teamwork and collaboration</li>
+    </ul>
+</section>
+
+<!-- Education -->
+<section id="education">
+    <h2>Educational Background</h2>
+    <p><strong>Course:</strong> (Your Course)</p>
+    <p><strong>School:</strong> (Your School Name)</p>
+    <p><strong>Year:</strong> (Year)</p>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+    <h2>Academic Projects</h2>
+    <div class="projects">
+        <div class="card">
+            <h3>Project Title</h3>
+            <p>Description of your academic or research project.</p>
+        </div>
+        <div class="card">
+            <h3>Project Title</h3>
+            <p>Skills used and learning outcomes.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Experience -->
+<section id="experience">
+    <h2>Experience & Training</h2>
+    <ul>
+        <li>Academic projects and research activities</li>
+        <li>Webinars, trainings, and seminars attended</li>
+        <li>Hands-on learning experiences</li>
+    </ul>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>Charisse Kaye G. Reyes | E-Portfolio</p>
+</footer>
+
+</body>
+</html>
